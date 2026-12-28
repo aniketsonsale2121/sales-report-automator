@@ -1,0 +1,19 @@
+date,product,quantity,price,amount,customer
+2026-12-01,Notebook,10,50,500,Rahul
+2026-12-01,Pen,20,10,200,Sneha
+01/12/2026, notebook ,5,50,250,Amit
+2026-12-02,Water Bottle,8,199,1592,Priya
+2026-12-02,Pen,15,10,150,Rahul
+2026-12-03,Backpack,3,899,2697,Karan
+2026-12-03,Notebook,,50,,Sneha
+2026-12-03,Water Bottle,6,199,1194,Anjali
+2026-12-04,PEN,30,10,300,Vikram
+2026-12-04,Backpack,2,899,1798,Priya
+2026-12-04,Backpack,2,899,1798,Priya
+2026-12-05,Notebook,12,50,600,Anjali
+2026-12-05,Calculator,4,450,1800,Amit
+05-12-2026,Calculator,2,450,900,Karan
+2026-12-06,Water Bottle,10,199,1990,Rahul
+2026-12-06,,5,100,500,Unknown
+2026-12-07,Pen,25,10,250,Sneha
+2026-12-07,Notebook,8,50,400,Vikram
